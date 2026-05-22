@@ -86,6 +86,11 @@
         box-shadow: 2px 1px 2px 2px black;
         cursor: pointer;
     }
+    .blue{
+        height:2px;
+        background-color: blue;
+        margin: 20px 20px;
+    }
 
     @media (max-width:748px) {
         .container {
@@ -180,14 +185,21 @@
 
             preview.innerHTML = `
 
+
             <h1>${name}</h1>
 
             <p><strong>Email: </strong> ${email}</p>
+            <div class="blue"></div>
             <p><strong>Phone: </strong> ${phone}</p>
+            <div class="blue"></div>
             <p><strong>Address: </strong> ${address}</p>
+            <div class="blue"></div>
             <p><strong>Skills: </strong> ${skills}</p>
+            <div class="blue"></div>
             <p><strong>Education: </strong> ${education}</p>
+            <div class="blue"></div>
             <p><strong>Experience: </strong> ${experience}</p>
+            <div class="blue"></div>
             <p><strong>Projects: </strong> ${projects}</p>
             `
         }
